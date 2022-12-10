@@ -1,5 +1,7 @@
 Welcome to the TypeScript-Study wiki!
 
+## Table of Content
+* [Generic](https://github.com/jihwooon/TypeScript-Study/wiki/Generic)
 
 
 
