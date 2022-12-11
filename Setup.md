@@ -32,7 +32,7 @@ npm i -D typescript ts-node
 ```
 
 ## `tsc-watch`
-
+`tsc-watch` 컴파일 상태에 반응하는 기능과 매개변수로 TypeScript컴파일을 시작합니다.
 ```sh
 npm i -D tsc-watch
 'tsc-watch --onSuccess \'node src/app.js\' '
