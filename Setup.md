@@ -5,6 +5,7 @@ yarn init or npm init
 ```
 
 ## `TypeScript init`
+타입 스크립트 컴파일러의 설정 파일인 `tsconfig.json` 파일을 생성하려면 `tsc --init`명령어를 입력합니다.
 
 ```sh
 npx tsc --init
