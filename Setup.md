@@ -22,7 +22,9 @@ tsc {실행 파일} --watch or tsc -w {실행 파일}
 npm i -D @types/node
 ```
 
-## `TypeScript`
+## `TypeScript @types/node`
+Promise 같은 타입을 사용하려면 `@types/node` 패키지를 설치해야 합니다.
+
 ``` sh
 npm i -D typescript ts-node
 ```
