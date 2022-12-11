@@ -30,3 +30,10 @@ Promise 같은 타입을 사용하려면 `@types/node` 패키지를 설치해야
 ``` sh
 npm i -D typescript ts-node
 ```
+
+## `tsc-watch`
+
+```sh
+npm i -D tsc-watch
+'tsc-watch --onSuccess \'node src/app.js\' '
+```
