@@ -12,6 +12,7 @@ npx tsc --init
 ```
 
 ## `TypeScript watch`
+`tsc -w` ts 코드가 변경될때마다 자동으로 컴파일 한 뒤 js로 실행합니다.
 
 ``` sh
 tsc {실행 파일} --watch or tsc -w {실행 파일}
